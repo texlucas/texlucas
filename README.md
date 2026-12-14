@@ -5,7 +5,7 @@
 ### About me
 
 ✨ Building software and solving complex problems since 2023  
-🔭 Currently researching scientific computing & ML with the [NFFT group](https://github.com/NFFT3/nfft) (TU Chemnitz)  
+🔭 Currently researching scientific computing & ML with the [NFFT group](https://github.com/NFFT/nfft) (TU Chemnitz)  
 💼 Previously built and maintained production systems at Oxian Digital  
 📚 Exploring distributed systems, cloud architecture, and AI-assisted engineering workflows  
 🎯 Goals: build scalable, high-impact products with global engineering teams  
